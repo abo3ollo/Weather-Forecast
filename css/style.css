@@ -1,0 +1,238 @@
+body {
+    background-color: #1e202b;
+
+}
+
+small {
+    color: gray;
+}
+
+
+.navbar-nav .nav-link.active {
+    border: 2px solid transparent;
+    border-color: #009ad8;
+    color: #009ad8;
+    padding: 5px 25px;
+    border-radius: 30px;
+}
+
+.nav-link {
+    padding: 5px 25px !important;
+    color: white;
+
+}
+
+.nav-link:focus,
+.nav-link:hover {
+    border: 2px solid #009ad8;
+    border-radius: 30px;
+    color: #009ad8;
+
+}
+
+/*  */
+
+.hero {
+
+    /* min-height: 350vh; */
+    background-image: url(../images/banner.png);
+    background-size: cover;
+    padding: 70px 0;
+    min-height: 350px;
+}
+
+.find-location {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    padding: 20px 25px;
+    padding-right: 160px;
+    font-size: 16px;
+    border: none;
+    border-radius: 50px;
+    background: #1e202b;
+    color: #94a3b8;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.find-location input[type="text"] {
+
+    color: white;
+}
+
+.search-button {
+    position: absolute;
+    right: 4px;
+    top: 4px;
+    padding: 15px 45px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    background: #06b6d4;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+
+.search-button:hover {
+    background: #0891b2;
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(6, 182, 212, 0.3);
+}
+
+/* //////////////////////////// */
+
+
+
+.forecast-content {
+    height: 100%;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(51, 65, 85, 0.9);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    margin-top: -100px;
+    margin-bottom: 50px;
+    transition: all 0.3s ease;
+}
+
+
+
+.forecast-content:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.today-forcast .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.today-forcast .day {
+    font-size: 18px;
+    color: #94a3b8;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+
+.today-forcast .date {
+    font-size: 18px;
+    color: #94a3b8;
+    text-transform: capitalize;
+}
+
+.today-forcast .location {
+    font-size: 24px;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+
+.today-forcast .degree {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+.today-forcast .num {
+    font-size: 72px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.today-forcast .forecast-icon {
+    width: 100px;
+    height: 100px;
+}
+
+.today-forcast .forecast-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.today-forcast .custom {
+    font-size: 18px;
+    color: #06b6d4;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* Additional info styling (for rain, wind, direction) */
+.today-forcast .info {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.today-forcast .info-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.today-forcast .info-item img,
+.today-forcast .info-item svg {
+    width: 20px;
+    height: 20px;
+    opacity: 0.7;
+}
+
+/* card 2 - 3 header */
+.today-forcast .header2 {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.forecast-table i {
+    color: grey;
+}
+/* ///////////////////// */
+
+.site-footer {
+    background: #262936;
+    padding: 50px 0;
+}
+.site-footer .social-links a {
+    width: 3.125rem;
+    height: 3.125rem;
+    display: inline-block;
+    border-radius: 50%;
+    background: #1e202b;
+    color: #009ad8;
+    text-align: center;
+    line-height: 2;
+    -webkit-transition: 0.3s ease;
+    transition: 0.3s ease;
+    font-size: 20px;
+    font-size: 1.4285714286em;
+}
+.site-footer .social-links a:hover {
+    background: #009ad8;
+    color: white;
+}

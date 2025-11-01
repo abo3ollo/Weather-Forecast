@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-dark py-5">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <a class="navbar-brand" href="#"><img src="./images/logo@2x.png" width="64" height="43" alt=""></a>
+        <div class="logo-type text-white ">
+          <p class="m-0 fs-5">Weather</p>
+          <small>tagline goes here</small>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item mx-3">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link" href="#">News</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link" href="#">Live Cameras</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link" href="#">Photos</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="container">
+      <div class="find-location">
+        <input class="search-input" id="search" type="text" placeholder="Find your location...">
+        <button class="search-button" id="submit">Find</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="forecast-table">
+    <div class="container">
+      <div class="row " id="forecast">
+        <div class="col-md-4">
+          <div class="forecast-content  text-white">
+            <div class="today-forcast">
+              <div class="header">
+                <div class="day">sunday</div>
+                <div class="date">30oct</div>
+              </div>
+              <div class="location">cairo</div>
+              <div class="degree">
+                <div class="num">20.5c</div>
+                <div class="forecast-icon"><img src="./images/cloudy rain.webp" alt=""></div>
+              </div>
+              <div class="custom ">party cloudy</div>
+              <span><i class="fa-solid fa-umbrella"> </i></span>
+              <span><i class="fa-solid fa-wind"></i></span>
+              <span><i class="fa-solid fa-compass"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="forecast-content  text-white">
+            <div class="today-forcast">
+              <div class="header2 text-center">
+                <div class="day">sunday</div>
+              </div>
+              <div class="d-flex flex-column justify-content-center align-items-center">
+
+                <div class="forecast-icon mb-3"><img class="w-75 h-75" src="./images/cloudy rain.webp" alt=""></div>
+                <div class="num fs-3">20.5c</div>
+                <p class="fs-5 text-muted mb-3">19c</p>
+                <div class="custom mb-5">Sunny</div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="forecast-content text-white">
+            <div class="today-forcast">
+              <div class="header2 text-center">
+                <div class="day">sunday</div>
+              </div>
+              <div class="d-flex flex-column justify-content-center align-items-center">
+
+                <div class="forecast-icon mb-3"><img class="w-75 h-75" src="./images/cloudy rain.webp" alt=""></div>
+                <div class="num fs-3">20.5c</div>
+                <p class="fs-5 text-muted mb-3">19c</p>
+                <div class="custom mb-5">party cloudy</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8">
+          <div class="find-location">
+            <input class="search-input"  type="text" placeholder="Enter your email to subscribe...">
+            <button class="search-button">subscribe</button>
+          </div>
+        </div>
+        <div class="col-md-3 col-md-offset-1">
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-google-plus"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-white">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+    </div>
+  </footer>
+
+
+  <script src="./javaScript/bootstrap.bundle.min.js"></script>
+  <script src="./javaScript/index.js"></script>
+</body>
+
+</html>
